@@ -51,7 +51,8 @@ export default function CartSidebar() {
         }
       };
 
-      const res = await fetch('http://localhost:5000/api/orders', {
+      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+      const res = await fetch(`${API_URL}/orders`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
