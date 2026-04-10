@@ -103,7 +103,7 @@ export default function AboutSection() {
             {/* Overlay gradient for text readability and moody effect */}
             <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent z-10 opacity-80 group-hover:opacity-60 transition-opacity duration-700"></div>
             <Image 
-              src="/aman_new_profile.jpg.jpg" 
+              src="/ceo_photo.jpg" 
               alt="Aman Raj - CEO & Founder"
               fill
               className="object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105 object-top"
